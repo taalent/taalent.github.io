@@ -5,7 +5,15 @@
       L01: { voorbereiding: "https://...", ppt: "https://...", print: "https://..." },
    3. LESSEN: kopieer een bestaande les om een nieuwe toe te voegen.
    ============================================================ */
-const DEELMAP = "";
+const DEELMAP = "https://drive.google.com/drive/folders/1a8WIHdfenXSJ1xuF9gBg08_NVG5vCnl9";
+const MAPPEN = {
+  lezen: "https://drive.google.com/drive/folders/14JkVQ7eYtDQdFkLKN8eirl4YnvdG_VjV",
+  spreken: "https://drive.google.com/drive/folders/1Jy6CXJiN-zCi0x1wcBdNGounZGKMrsh8",
+  woord: "https://drive.google.com/drive/folders/1UNmwFYlhM_sWos54Am--lLbfHXNtynaA",
+  schrijven: "https://drive.google.com/drive/folders/1xolIAd3XSAwK_Hfw7CqBcPTIyk5ld7OY",
+  taal: "https://drive.google.com/drive/folders/1MjiqGdcPoFVtDrArRH2AdZ11d3oiwWE7",
+  algemeen: "https://drive.google.com/drive/folders/1TAkIwxrPvEAWaUwA0M3dMY5hgJ1ZrW9O"
+};
 const LINKS = {
 };
 
