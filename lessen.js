@@ -21,21 +21,23 @@ const THEMAS = { spreken: "Spreken en instructies", lezen: "Lezen en luisteren",
 const NIVEAUS = { 1: "Starter", 2: "Op weg", 3: "Taalheld" };
 const RUIMTES = { klas: "Klaslokaal", zaal: "Grote klas of gang", turn: "Turnzaal of speelplaats" };
 
-/* Minimumdoelen Nederlands, eerste graad A-stroom, kort samengevat. Per les zet je de nummers bij "doelen". */
+/* Minimumdoelen Nederlands van de eerste graad, kort samengevat.
+   Vooraan staat het nummer in de A-stroom, bij "b" het nummer in de B-stroom (leeg = bestaat daar niet).
+   Per les zet je de nummers van de A-stroom bij "doelen". */
 const DOELEN = {
-  "02.01": "Onderwerp, hoofdgedachte en hoofdpunten bepalen",
-  "02.02": "Informatie beoordelen op betrouwbaarheid en bruikbaarheid",
-  "02.03": "Relevante informatie selecteren",
-  "02.04": "Notities nemen",
-  "02.05": "Doelgericht spreken en schrijven",
-  "02.06": "Zich creatief uitdrukken met taal",
-  "02.07": "Doelgericht deelnemen aan interactie",
-  "02.08": "Strategieën inzetten",
-  "02.09": "Woordenschat inzetten",
-  "02.10": "Inzicht in het taalsysteem toepassen",
-  "02.11": "Inzicht in taalgebruik toepassen",
-  "02.12": "Overeenkomsten en verschillen tussen talen aangeven",
-  "02.13": "Beleving van literaire teksten verwoorden"
+  "02.01": { tekst: "Onderwerp, hoofdgedachte en hoofdpunten bepalen", b: "02.01" },
+  "02.02": { tekst: "Informatie beoordelen op betrouwbaarheid en bruikbaarheid", b: "02.02" },
+  "02.03": { tekst: "Relevante informatie selecteren", b: "02.03" },
+  "02.04": { tekst: "Notities nemen", b: "" },
+  "02.05": { tekst: "Doelgericht spreken en schrijven", b: "02.04" },
+  "02.06": { tekst: "Zich creatief uitdrukken met taal", b: "02.05" },
+  "02.07": { tekst: "Doelgericht deelnemen aan interactie", b: "02.06" },
+  "02.08": { tekst: "Strategieën inzetten", b: "02.07" },
+  "02.09": { tekst: "Woordenschat inzetten", b: "02.08" },
+  "02.10": { tekst: "Inzicht in het taalsysteem toepassen", b: "02.09" },
+  "02.11": { tekst: "Inzicht in taalgebruik toepassen", b: "02.10" },
+  "02.12": { tekst: "Overeenkomsten en verschillen tussen talen aangeven", b: "02.11" },
+  "02.13": { tekst: "Beleving van literaire teksten verwoorden", b: "02.12" }
 };
 
 const LESSEN = [
