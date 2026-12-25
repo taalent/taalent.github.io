@@ -15,6 +15,11 @@ const MAPPEN = {
   algemeen: "https://drive.google.com/drive/folders/1TAkIwxrPvEAWaUwA0M3dMY5hgJ1ZrW9O"
 };
 const LINKS = {
+  L12: {
+    voorbereiding: "https://drive.google.com/file/d/1q1yvcc_D-25jDAwV8XWtsW_OKWo5HEn1/view",
+    ppt: "https://drive.google.com/file/d/1CoP3C3Cam0ScVDb-gG25DgroMgaDcIcl/view",
+    print: "https://drive.google.com/file/d/1ZA-YeniVH6k8W_0fzXDot_G2i_zT2py3/view"
+  }
 };
 
 const THEMAS = { spreken: "Spreken en instructies", lezen: "Lezen en luisteren", woord: "Woordenschat en vaktaal", schrijven: "Schrijven", taal: "Taal ontdekken" };
